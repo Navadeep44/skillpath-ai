@@ -3,7 +3,7 @@ import React from "react";
 const Footer = () => {
   return (
     <footer style={styles.footer}>
-      <p>© 2026 SkillPath AI. All rights reserved.</p>
+      <p>© 2026 SkillPath AI.  All rights reserved.</p>
 
       <div style={styles.links}>
         <span>About</span>
